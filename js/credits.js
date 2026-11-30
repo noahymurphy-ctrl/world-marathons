@@ -36,13 +36,6 @@ window.WM_CREDITS = [
 "page": "https://commons.wikimedia.org/wiki/File:Runners_at_Mile_19_Boston_Marathon_2021.agr.jpg"
 },
 {
-"key": "boston-crowd",
-"title": "File:Boston Marathon 2019 runners crossing Walnut Street.agr.jpg",
-"artist": "ArnoldReinhold",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Boston_Marathon_2019_runners_crossing_Walnut_Street.agr.jpg"
-},
-{
 "key": "london-bridge",
 "title": "File:2021 London Marathon.jpg",
 "artist": "DanHuddleston",
@@ -57,13 +50,6 @@ window.WM_CREDITS = [
 "page": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_-_geograph.org.uk_-_7048997.jpg"
 },
 {
-"key": "berlin-crowd",
-"title": "File:Berlin-Marathon - Ziel - Brandenburger Tor - Foto- H. Milde.jpg",
-"artist": "Mischelbach",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Berlin-Marathon_-_Ziel_-_Brandenburger_Tor_-_Foto-_H._Milde.jpg"
-},
-{
 "key": "berlin-gate",
 "title": "File:1000 - Ziel Berlin Marathon.jpg",
 "artist": "Lear 21",
@@ -71,25 +57,11 @@ window.WM_CREDITS = [
 "page": "https://commons.wikimedia.org/wiki/File:1000_-_Ziel_Berlin_Marathon.jpg"
 },
 {
-"key": "chicago-runners",
-"title": "File:2019 Chicago Marathon.jpg",
-"artist": "Kenneth C. Zirkel",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2019_Chicago_Marathon.jpg"
-},
-{
 "key": "nyc-skyline",
 "title": "File:2024-11-17-Lower Manhattan-0593.jpg",
 "artist": "Superbass",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:2024-11-17-Lower_Manhattan-0593.jpg"
-},
-{
-"key": "nyc-queensboro",
-"title": "File:NYC 2013 Marathon thunder enter QBB jeh.jpg",
-"artist": "Jim.henderson",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:NYC_2013_Marathon_thunder_enter_QBB_jeh.jpg"
 },
 {
 "key": "sydney-opera",
@@ -225,13 +197,6 @@ window.WM_CREDITS = [
 "page": "https://commons.wikimedia.org/wiki/File:2024_New_York_City_Marathon_Elite_Women_Leaders.jpg"
 },
 {
-"key": "chicago-canyon",
-"title": "File:2019 Chicago Rock n Roll Half Marathon (48349343816).jpg",
-"artist": "Phil Roeder from Des Moines, IA, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:2019_Chicago_Rock_n_Roll_Half_Marathon_(48349343816).jpg"
-},
-{
 "key": "london-elite",
 "title": "File:2017 London Marathon - Mary Keitany.jpg",
 "artist": "Katie Chan",
@@ -244,5 +209,33 @@ window.WM_CREDITS = [
 "artist": "Benh LIEU SONG (Flickr)",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_(3)_2019-06-21.jpg"
+},
+{
+"key": "london-pair",
+"title": "File:2017 London Marathon - Andrew Lemoncello & Chris Thompson.jpg",
+"artist": "Katie Chan",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:2017_London_Marathon_-_Andrew_Lemoncello_&_Chris_Thompson.jpg"
+},
+{
+"key": "tokyo-runner",
+"title": "File:Tokyo Marathon 2019 Runner (32321717927).jpg",
+"artist": "nakashi from Chofu, Tokyo, JAPAN",
+"license": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tokyo_Marathon_2019_Runner_(32321717927).jpg"
+},
+{
+"key": "chicago-pack",
+"title": "File:Chicago marathon 2019.jpg",
+"artist": "Kenneth C. Zirkel",
+"license": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chicago_marathon_2019.jpg"
+},
+{
+"key": "nyc-men",
+"title": "File:2024 New York City Marathon Elite Men Leaders.jpg",
+"artist": "Nrbelex",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:2024_New_York_City_Marathon_Elite_Men_Leaders.jpg"
 }
 ];

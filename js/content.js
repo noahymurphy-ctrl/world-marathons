@@ -13,10 +13,10 @@
   const MAJORS = [
     { city: 'Tokyo', label: 'March · Japan · est. 2007', img: 'tokyo-elite', alt: 'Elite runners on a wet Tokyo street' },
     { city: 'Boston', label: 'April · USA · est. 1897', img: 'boston-mile19', alt: 'Runners passing the mile 19 marker in Newton' },
-    { city: 'London', label: 'April · UK · est. 1981', img: 'london-night', alt: 'Tower Bridge lit at dusk over the Thames' },
+    { city: 'London', label: 'April · UK · est. 1981', img: 'london-bridge', alt: 'Runners pouring through the arch of Tower Bridge' },
     { city: 'Sydney', label: 'Late winter · Australia · est. 2001', img: 'sydney-harbour', alt: 'The Opera House and Harbour Bridge at dusk' },
     { city: 'Berlin', label: 'September · Germany · est. 1974', img: 'berlin-gate', alt: 'Runners approaching the Brandenburg Gate' },
-    { city: 'Chicago', label: 'October · USA · est. 1977', img: 'chicago-canyon', alt: 'Runners passing beneath the elevated tracks in the Loop' },
+    { city: 'Chicago', label: 'October · USA · est. 1977', img: 'chicago-pack', alt: 'A pack of runners through downtown Chicago' },
     { city: 'New York', label: 'November · USA · est. 1970', img: 'nyc-skyline', alt: 'Lower Manhattan skyline at dusk from Brooklyn' },
   ];
   mount('cs-slides', MAJORS.map((m) =>
@@ -35,8 +35,6 @@
     { label: 'Kaminarimon · Tokyo', img: 'tokyo-crowd', alt: 'Runners in rain ponchos passing the Kaminarimon gate' },
     { label: 'Tower Bridge · London, near halfway', img: 'london-bridge', alt: 'Runners pouring through the arch of Tower Bridge' },
     { label: 'Harbour Bridge · Sydney', img: 'sydney-bridge', alt: 'The Sydney Harbour Bridge at night under a full moon' },
-    { label: 'Newton Hills · Boston', img: 'boston-crowd', alt: 'Spectators lining a tree-lined Boston course' },
-    { label: 'Queensboro Bridge · New York, mile 15', img: 'nyc-queensboro', alt: 'Runners streaming off the Queensboro Bridge' },
     { label: 'Panathenaic Stadium · Athens, the finish', img: 'athens-stadium', alt: 'The marble Panathenaic Stadium lit at night' },
   ];
   mount('stk-frame', LANDMARKS.map((c, i) =>
@@ -48,8 +46,8 @@
 
   /* ---- Anatomy of 42.195 (process rail) ---- */
   const STEPS = [
-    { km: '0 km', title: 'The gun', text: 'Corrals, nerves, and a whole city holding its breath.', img: 'berlin-crowd' },
-    { km: '10 km', title: 'Settle', text: 'Find the rhythm you rehearsed for sixteen weeks.', img: 'chicago-runners' },
+    { km: '0 km', title: 'The gun', text: 'Corrals, nerves, and a whole city holding its breath.', img: 'nyc-men' },
+    { km: '10 km', title: 'Settle', text: 'Find the rhythm you rehearsed for sixteen weeks.', img: 'chicago-pack' },
     { km: '21.1 km', title: 'Halfway', text: 'Bank nothing. The race has not started yet.', img: 'london-bridge' },
     { km: '30 km', title: 'The wall', text: 'Glycogen runs low. This is where marathons are decided.', img: 'boston-mile19' },
     { km: '42.195', title: 'The line', text: 'The last 195 metres are the longest of your life.', img: 'boston-finish' },
@@ -80,7 +78,7 @@
   /* ---- The Index (hover index) ---- */
   const INDEX = [
     ['Tokyo', 'tokyo-night'], ['Boston', 'boston-finish'], ['London', 'london-night'], ['Sydney', 'sydney-opera'],
-    ['Berlin', 'berlin-gate'], ['Chicago', 'chicago-canyon'], ['New York', 'nyc-skyline'], ['Athens', 'athens-stadium'],
+    ['Berlin', 'berlin-gate'], ['Chicago', 'chicago-pack'], ['New York', 'nyc-skyline'], ['Athens', 'athens-stadium'],
     ['Paris', 'paris'], ['Rome', 'rome'], ['Valencia', 'valencia'], ['Amsterdam', 'amsterdam'], ['Osaka', 'osaka'],
     ['Seoul', 'seoul'], ['Cape Town', 'capetown'], ['Big Sur', 'bigsur'], ['Honolulu', 'honolulu'],
   ];
@@ -89,8 +87,8 @@
   ).join(''));
 
   /* ---- Faces of the road (scale slider) ---- */
-  const FACES = ['elite-pack', 'tokyo-elite', 'boston-mile19', 'chicago-runners', 'london-elite', 'berlin-crowd',
-    'tokyo-crowd', 'nyc-queensboro', 'london-bridge', 'chicago-canyon', 'boston-crowd', 'nyc-elite'];
+  const FACES = ['nyc-men', 'tokyo-elite', 'london-pair', 'chicago-pack', 'london-elite', 'tokyo-runner',
+    'boston-mile19', 'london-bridge', 'tokyo-crowd', 'elite-pack', 'nyc-elite', 'boston-finish'];
   mount('scs-scene', FACES.map((k) =>
     `<div class="scs_card" data-anm-scale-slider-card><img class="scs_img" src="${SM(k)}" alt="" draggable="false"></div>`
   ).join(''));

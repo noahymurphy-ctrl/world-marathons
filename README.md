@@ -10,7 +10,7 @@ Seven Majors, the races beyond them, and the 42,195 metres they all share.
 
 <br>
 
-<img src="docs/screens/hero.jpg" alt="Hero: thousands of runners streaming toward the Brandenburg Gate under the headline 'Forty-two kilometres, one hundred and ninety-five metres.'" width="100%">
+<img src="docs/screens/hero.jpg" alt="Hero: the elite women's pack racing up First Avenue in New York under the headline 'Forty-two kilometres, one hundred and ninety-five metres.'" width="100%">
 
 </div>
 
