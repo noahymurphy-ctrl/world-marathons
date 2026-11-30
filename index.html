@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en" class="is-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>42.195 — The World Marathons</title>
+  <meta name="description" content="A cinematic atlas of the world's marathons: the seven Majors, the races beyond them, and the 42,195 metres they all share.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='none' stroke='%23ff4d1a' stroke-width='12'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/CormorantGaramond-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/berlin-crowd.jpg?v=7" as="image">
+
+  <link rel="stylesheet" href="vendor/gooey-preloader.css?v=7">
+  <link rel="stylesheet" href="vendor/floating-navbar.css?v=7">
+  <link rel="stylesheet" href="vendor/multi-level-drawer-menu.css?v=7">
+  <link rel="stylesheet" href="vendor/text-reveal.css?v=7">
+  <link rel="stylesheet" href="vendor/rotating-words.css?v=7">
+  <link rel="stylesheet" href="vendor/echo-headline.css?v=7">
+  <link rel="stylesheet" href="vendor/dual-scramble.css?v=7">
+  <link rel="stylesheet" href="vendor/curtain-slider.css?v=7">
+  <link rel="stylesheet" href="vendor/split-flap-board.css?v=7">
+  <link rel="stylesheet" href="vendor/stacking-cards.css?v=7">
+  <link rel="stylesheet" href="vendor/process-rail.css?v=7">
+  <link rel="stylesheet" href="vendor/ascii-overlay.css?v=7">
+  <link rel="stylesheet" href="vendor/feature-dialog.css?v=7">
+  <link rel="stylesheet" href="vendor/diagonal-gallery.css?v=7">
+  <link rel="stylesheet" href="vendor/hover-index.css?v=7">
+  <link rel="stylesheet" href="vendor/scale-slider.css?v=7">
+  <link rel="stylesheet" href="vendor/magnetic-tag-cloud.css?v=7">
+  <link rel="stylesheet" href="vendor/elastic-divider.css?v=7">
+  <link rel="stylesheet" href="vendor/accordion.css?v=7">
+  <link rel="stylesheet" href="vendor/image-fly-in.css?v=7">
+  <link rel="stylesheet" href="css/site.css?v=7">
+</head>
+<body>
+
+<div class="wm-grain" aria-hidden="true"></div>
+
+<!-- ============ NAV: floating navbar + drawer ============ -->
+<header class="fnb_wrap" data-anm-floating-navbar data-anm-dock-threshold="80" data-anm-dock-duration="0.42"
+  data-anm-dock-ease="annnimate" data-anm-dock-mode="toggle" data-anm-dock-offset="12" data-anm-dock-mark="42.195">
+  <div class="fnb_bg" data-anm-fnb-bg aria-hidden="true"></div>
+  <nav class="fnb_nav" data-anm-fnb-nav aria-label="Main">
+    <a class="fnb_logo" data-anm-fnb-logo href="#top" aria-label="42.195 home"><span class="fnb_logo_text" data-anm-fnb-logo-text>42.195</span></a>
+    <ul class="fnb_links">
+      <li class="fnb_links_item"><a class="fnb_link" data-anm-fnb-link href="#majors">Majors</a></li>
+      <li class="fnb_links_item"><a class="fnb_link" data-anm-fnb-link href="#course">Race day</a></li>
+      <li class="fnb_links_item"><a class="fnb_link" data-anm-fnb-link href="#beyond">Beyond</a></li>
+      <li class="fnb_links_item"><a class="fnb_link" data-anm-fnb-link href="#index">Index</a></li>
+    </ul>
+    <a class="fnb_cta" data-anm-fnb-cta href="#index" data-wm-open-menu>Find a race</a>
+  </nav>
+</header>
+
+<div class="mldm_wrap" data-anm-multi-level-drawer-menu data-anm-duration="0.9" data-anm-ease="expo.out" data-anm-stagger="0.06" data-anm-panel-bg="#141413">
+  <button class="mldm_toggle" data-anm-mldm-toggle aria-expanded="false" aria-controls="mldm_overlay" aria-label="Open navigation menu">
+    <span class="mldm_toggle_label_wrap"><span class="mldm_toggle_label_track" data-anm-mldm-label-track>
+      <span class="mldm_toggle_label mldm_toggle_label_open" data-anm-mldm-label-open>Menu</span>
+      <span class="mldm_toggle_label mldm_toggle_label_close">Close</span>
+    </span></span>
+    <span class="mldm_toggle_icon" aria-hidden="true"><span class="mldm_toggle_line mldm_toggle_line_top" data-anm-mldm-icon-top></span><span class="mldm_toggle_line mldm_toggle_line_bottom" data-anm-mldm-icon-bottom></span></span>
+  </button>
+  <div class="mldm_overlay" id="mldm_overlay" data-anm-mldm-overlay role="dialog" aria-modal="true" aria-label="Navigation" aria-hidden="true" inert>
+    <button class="mldm_scrim" data-anm-mldm-scrim aria-label="Close menu" tabindex="-1"></button>
+    <aside class="mldm_panel mldm_panel_primary" data-anm-mldm-panel data-anm-mldm-panel-level="1">
+      <div class="mldm_panel_inner">
+        <nav class="mldm_primary_nav" aria-label="Primary">
+          <ul class="mldm_list">
+            <li class="mldm_item"><button class="mldm_primary" data-anm-mldm-primary data-anm-mldm-target="majors" aria-expanded="false"><span class="mldm_primary_dot" aria-hidden="true"></span><span class="mldm_primary_label">The Majors</span></button></li>
+            <li class="mldm_item"><button class="mldm_primary" data-anm-mldm-primary data-anm-mldm-target="beyond" aria-expanded="false"><span class="mldm_primary_dot" aria-hidden="true"></span><span class="mldm_primary_label">Beyond</span></button></li>
+            <li class="mldm_item"><button class="mldm_primary" data-anm-mldm-primary data-anm-mldm-target="race" aria-expanded="false"><span class="mldm_primary_dot" aria-hidden="true"></span><span class="mldm_primary_label">Race day</span></button></li>
+            <li class="mldm_item"><button class="mldm_primary" data-anm-mldm-primary data-anm-mldm-target="atlas" aria-expanded="false"><span class="mldm_primary_dot" aria-hidden="true"></span><span class="mldm_primary_label">Atlas</span></button></li>
+          </ul>
+          <a class="mldm_explore" data-anm-mldm-secondary href="#index" data-wm-nav>Open the index</a>
+        </nav>
+        <div class="mldm_cards">
+          <a class="mldm_card" data-anm-mldm-secondary href="#majors" data-wm-nav><span class="mldm_card_media"><img class="mldm_card_img" src="assets/img/tokyo-night-sm.jpg?v=7" alt="Tokyo at night" loading="lazy" /></span><span class="mldm_card_label">Seven Majors</span></a>
+          <a class="mldm_card" data-anm-mldm-secondary href="#why" data-wm-nav><span class="mldm_card_media"><img class="mldm_card_img" src="assets/img/athens-stadium-sm.jpg?v=7" alt="Panathenaic Stadium" loading="lazy" /></span><span class="mldm_card_label">Why 42.195</span></a>
+        </div>
+        <nav class="mldm_footer_nav" aria-label="Secondary">
+          <a class="mldm_footer_link" data-anm-mldm-secondary href="#faq" data-wm-nav>FAQ</a>
+          <a class="mldm_footer_link" data-anm-mldm-secondary href="#credits" data-wm-nav>Credits</a>
+        </nav>
+      </div>
+    </aside>
+    <aside class="mldm_panel mldm_panel_secondary" data-anm-mldm-panel data-anm-mldm-panel-level="2">
+      <button class="mldm_back" data-anm-mldm-back aria-label="Back to primary categories"><span class="mldm_back_icon" aria-hidden="true"></span><span class="mldm_back_label">Back</span></button>
+      <div class="mldm_panel_inner">
+        <div class="mldm_sublist_stack" data-anm-mldm-sublist-stack id="wm-sublists"></div>
+        <a class="mldm_sub_explore" data-anm-mldm-secondary href="#index" data-wm-nav>All marathons</a>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============ 00 HERO: gooey preloader opens onto Berlin ============ -->
+  <section class="gp_wrap wm-hero" data-anm-gooey-preloader data-anm-min-duration="2.4" data-anm-goo="14" data-anm-blobs="6" data-anm-reveal-duration="1.3">
+    <div class="gp_page" data-anm-gp-page>
+      <img class="gp_page_img" data-anm-gp-page-img src="assets/img/berlin-crowd.jpg?v=7" width="1920" height="1440" alt="Thousands of runners streaming toward the Brandenburg Gate">
+      <p class="wm-hero_meta"><span>The World Marathons</span><span>An atlas in seven cities and beyond</span></p>
+      <h1 class="gp_headline">
+        <span class="gp_line"><span class="gp_line_inner" data-anm-gp-line>Forty-two kilometres,</span></span>
+        <span class="gp_line"><span class="gp_line_inner gp_line_dim" data-anm-gp-line>one hundred and ninety-five metres.</span></span>
+      </h1>
+      <p class="wm-hero_caption">Brandenburger Tor · Berlin<br><span>Scroll to begin</span></p>
+    </div>
+    <div class="gp_loader" data-anm-gp-loader role="progressbar" aria-label="Loading the page" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <svg class="gp_goo" data-anm-gp-svg aria-hidden="true" focusable="false"><defs>
+        <filter data-anm-gp-filter="blobs" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
+          <feGaussianBlur in="SourceGraphic" stdDeviation="0" />
+          <feColorMatrix mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -9" />
+        </filter></defs><g class="gp_blobs" data-anm-gp-blobs></g></svg>
+      <p class="gp_count" data-anm-gp-count aria-hidden="true"></p>
+    </div>
+    <svg class="gp_mark" data-anm-gp-mark viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M50 4a46 46 0 1 0 0 92a46 46 0 1 0 0-92Zm0 16a30 30 0 1 1 0 60a30 30 0 1 1 0-60Z"/><rect x="47" y="0" width="6" height="22"/></svg>
+  </section>
+
+  <!-- ============ 01 MANIFESTO: text reveal ============ -->
+  <section class="wm-sec wm-dark wm-manifesto" data-anm-fnb-hide-start>
+    <p class="wm-eyebrow"><span>01</span> The distance</p>
+    <div class="text_reveal_wrap">
+      <h2 class="text_reveal_text" data-anm-scroll-text-reveal data-anm-start="top 78%" data-anm-stagger="0.09">
+        In 1908 the Olympic marathon left the lawns of Windsor Castle and finished beneath the royal box at White City.
+        It measured <strong>42,195 metres</strong>. Every marathon on earth still runs exactly that far: through
+        <strong>Tokyo’s neon</strong>, over <strong>Boston’s hills</strong>, across the <strong>bridges of New York</strong>.
+      </h2>
+    </div>
+  </section>
+
+  <!-- ============ 02 ROTATING WORDS ============ -->
+  <section class="rw_page wm-rw" aria-label="Host cities">
+    <div class="rw_track" data-anm-rw-track>
+      <div class="rw_stage">
+        <div class="rw_wheel" data-anm-rotating-words data-anm-scrub="true" data-anm-spin="2.4" data-anm-settle="0.15" data-anm-step="18" data-anm-hold="0" data-anm-snap="false" data-anm-start="top 75%" data-anm-once="false" data-anm-nav="false" data-anm-blur="8">
+          <ul class="rw_list" data-anm-rw-list>
+            <li class="rw_item">Tokyo</li><li class="rw_item">Boston</li><li class="rw_item">London</li><li class="rw_item">Sydney</li>
+            <li class="rw_item">Berlin</li><li class="rw_item">Chicago</li><li class="rw_item">New York</li><li class="rw_item">Athens</li>
+            <li class="rw_item">Valencia</li><li class="rw_item">Big Sur</li><li class="rw_item">Everest</li><li class="rw_item">Anywhere</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 ECHO HEADLINE ============ -->
+  <section class="eh_page wm-echo" aria-label="42.195">
+    <div class="eh_track" data-anm-echo-headline data-anm-copies="10" data-anm-depth="1" data-anm-rotate-x="24" data-anm-rotate-y="-18" data-anm-rotate-z="0" data-anm-fade="opacity" data-anm-trigger="scrub" data-anm-scrub="0.5" data-anm-hold="0.2" data-anm-once="false">
+      <div class="eh_stage"><div class="eh_slab"><h2 class="eh_word" data-anm-eh-word>42.195</h2></div></div>
+    </div>
+  </section>
+
+  <!-- ============ 04 THE SEVEN MAJORS: curtain slider ============ -->
+  <section class="wm-sec wm-dark wm-majors" id="majors">
+    <div class="wm-head">
+      <p class="wm-eyebrow"><span>02</span> Abbott World Marathon Majors</p>
+      <h2 class="wm-title dual_scramble_headline" data-anm-dual-scramble data-anm-trigger="scroll, hover" data-anm-duration="0.9" data-anm-start="top 85%">The Seven Majors</h2>
+      <p class="wm-lede">Seven cities, one series, and a star for every finish line. Drag or swipe to change city.</p>
+    </div>
+    <div class="cs_wrap wm-cs" data-anm-curtain-slider data-anm-duration="1.1" data-anm-ease="annnimate" data-anm-columns="12" data-anm-auto="6" data-anm-drag="true" data-anm-stagger="0.0125">
+      <div class="cs_slides" data-anm-cs-slides hidden id="cs-slides"></div>
+      <div class="cs_stage" data-anm-cs-stage></div>
+    </div>
+  </section>
+
+  <!-- ============ 05 DEPARTURES: split flap board ============ -->
+  <section class="wm-departures" aria-label="Departures board">
+    <div class="wm-departures_head">
+      <p class="wm-eyebrow"><span>03</span> Departures</p>
+      <p class="wm-hint">Tap the board to flip</p>
+    </div>
+    <div class="sfb_wrap" data-anm-split-flap-board data-anm-duration="0.36" data-anm-stagger="0.015" data-anm-cycles="3" data-anm-bounce="32">
+      <div class="sfb_sets" data-anm-sfb-sets hidden id="sfb-sets"></div>
+      <div class="sfb_stage" data-anm-sfb-stage></div>
+    </div>
+  </section>
+
+  <div class="wm-divider wm-divider--dark"><div class="eldv_divider" data-anm-elastic-divider data-anm-color="rgba(242,242,239,0.28)" data-anm-weight="1" data-anm-frequency="2.6" data-anm-damping="0.72" data-anm-sensitivity="1" data-anm-max-amplitude="42"><svg class="eldv_svg" data-anm-elastic-divider-svg aria-hidden="true" focusable="false"><path class="eldv_path" data-anm-elastic-divider-path fill="none" stroke-linecap="round"></path></svg></div></div>
+
+  <!-- ============ 06 LANDMARKS: stacking cards ============ -->
+  <section class="wm-landmarks">
+    <div class="wm-head wm-head--center">
+      <p class="wm-eyebrow"><span>04</span> Landmarks on the line</p>
+      <h2 class="wm-title dual_scramble_headline" data-anm-dual-scramble data-anm-trigger="scroll, hover" data-anm-duration="0.9" data-anm-start="top 85%">The course is the city</h2>
+    </div>
+    <section class="stk_section" data-anm-stacking-cards aria-label="Landmarks">
+      <div class="stk_stage"><div class="stk_view">
+        <ol class="stk_frame" id="stk-frame"></ol>
+        <nav class="stk_index" data-anm-stk-index aria-label="Card index"></nav>
+      </div></div>
+    </section>
+  </section>
+
+  <!-- ============ 07 ANATOMY: process rail ============ -->
+  <section class="wm-light wm-course" id="course">
+    <div class="wm-head">
+      <p class="wm-eyebrow"><span>05</span> Race day</p>
+      <h2 class="wm-title wm-title--ink dual_scramble_headline" data-anm-dual-scramble data-anm-trigger="scroll, hover" data-anm-duration="0.9" data-anm-start="top 85%" data-anm-color2="wm-ds-ink">Anatomy of 42.195</h2>
+    </div>
+    <section class="prl_wrap" data-anm-process-rail data-anm-scrub="0.6" data-anm-bead-size="12" data-anm-sticky="true" data-anm-stagger="0.08">
+      <div class="prl_stage"><div class="prl_rail" data-anm-prl-rail>
+        <svg class="prl_svg prl_svg_desktop" viewBox="0 0 1200 40" aria-hidden="true" focusable="false"><path class="prl_path" data-anm-prl-path="desktop" d="M 20 20 L 1180 20" /></svg>
+        <svg class="prl_svg prl_svg_mobile" viewBox="0 0 80 560" aria-hidden="true" focusable="false"><path class="prl_path" data-anm-prl-path="mobile" d="M 40 16 L 40 544" /></svg>
+        <span class="prl_bead" data-anm-prl-bead></span>
+        <ol class="prl_steps" id="prl-steps"></ol>
+      </div></div>
+    </section>
+  </section>
+
+  <!-- ============ 08 PACE: ascii overlay ============ -->
+  <section class="wm-ascii shader-scroll-wrapper" aria-label="Pace">
+    <div class="wm-ascii_sticky">
+      <div class="asov_container" data-anm-ascii-overlay data-anm-image="assets/img/elite-pack.jpg?v=7" data-anm-cell-size="9" data-anm-glyphs="4,2,1,9,5,:,/,K,M" data-anm-thresh-low="0.3" data-anm-thresh-high="0.72" data-anm-whitening="0.6" data-anm-opacity="0.9" data-anm-jitter="0.35" data-anm-reshuffle-rate="0.6" data-anm-detail-thresh="0.1" data-anm-detail-strength="1" data-anm-char-gap="0.3"></div>
+      <div class="wm-ascii_copy">
+        <p class="wm-eyebrow"><span>06</span> Pace</p>
+        <h2 class="wm-display">The fastest humans alive<br><span class="wm-dim">run it in about two hours.</span></h2>
+        <dl class="wm-stats">
+          <div><dt>≈ 2:50</dt><dd>min per km, elite men</dd></div>
+          <div><dt>≈ 4:30</dt><dd>typical finish, everyone else</dd></div>
+          <div><dt>1921</dt><dd>year the distance was made standard</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 09 WHY 42.195: feature dialog ============ -->
+  <section class="wm-why" id="why">
+    <div class="wm-why_copy">
+      <p class="wm-eyebrow"><span>07</span> The story</p>
+      <h2 class="wm-display">Why not just<br><span class="wm-dim">forty kilometres?</span></h2>
+      <p class="wm-lede">Blame a castle, a stadium and a royal box. Open the file.</p>
+    </div>
+    <div class="fdg_stage wm-fdg" data-anm-feature-dialog data-anm-duration="0.55" data-anm-ease="annnimate">
+      <div class="fdg_tile" data-anm-fdg-tile>
+        <div class="fdg_gradient fdg_tile_gradient"></div>
+        <div class="fdg_tile_copy"><div class="fdg_tile_label">London, 1908</div><h3 class="fdg_tile_title">Windsor to White City</h3></div>
+        <div class="fdg_tile_media" data-anm-fdg-tile-media><img class="fdg_tile_img" src="assets/img/athens-track-sm.jpg?v=7" alt="The stadium track seen from the top row" loading="lazy" decoding="async" /></div>
+        <button type="button" class="fdg_toggle" data-anm-fdg-toggle aria-label="Open the story"><svg class="fdg_glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path class="fdg_glyph_tr" d="M10 2H14V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path class="fdg_glyph_bl" d="M6 14H2V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+      </div>
+      <div class="fdg_overlay" data-anm-fdg-overlay></div>
+      <div class="fdg_modal" data-anm-fdg-modal>
+        <div class="fdg_gradient fdg_panel_gradient" data-anm-fdg-gradient></div>
+        <div class="fdg_panel"><section class="fdg_sheet" data-anm-fdg-sheet>
+          <button type="button" class="fdg_close" data-anm-fdg-close aria-label="Close dialog"><svg class="fdg_glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg></button>
+          <div class="fdg_sheet_inner">
+            <div class="fdg_sheet_grid"><div class="fdg_sheet_main">
+              <div class="fdg_title_mask"><h2 class="fdg_sheet_title" data-anm-fdg-title>Windsor to White City</h2></div>
+              <p class="fdg_sheet_text">For the 1908 London Olympics the course started on the grounds of Windsor Castle and finished in front of the royal box inside the new stadium at White City. The run came out at 26 miles and 385 yards. Italy’s Dorando Pietri reached the stadium first, collapsed on the track, and was helped over the line by officials, which cost him the gold. The race made the distance famous, and in 1921 it became the official one.</p>
+              <div class="fdg_actions"><a class="fdg_btn fdg_btn_primary" href="#beyond" data-fdg-jump>See where it is run today</a></div>
+            </div></div>
+            <div class="fdg_media_row">
+              <div class="fdg_media_cell"><img class="fdg_sheet_img" src="assets/img/athens-stadium-sm.jpg?v=7" alt="The Panathenaic Stadium at night" loading="lazy" decoding="async" /></div>
+              <div class="fdg_media_cell"><img class="fdg_sheet_img" src="assets/img/boston-finish-sm.jpg?v=7" alt="The Boston Marathon finish on Boylston Street" loading="lazy" decoding="async" /></div>
+            </div>
+            <div class="fdg_stats">
+              <div class="fdg_stat"><div class="fdg_stat_num">1908</div><div class="fdg_stat_label">London Olympic Games</div></div>
+              <div class="fdg_stat"><div class="fdg_stat_num">26.2 mi</div><div class="fdg_stat_label">26 miles, 385 yards</div></div>
+              <div class="fdg_stat"><div class="fdg_stat_num">1921</div><div class="fdg_stat_label">Made the standard</div></div>
+            </div>
+            <div class="fdg_sheet_media"><img class="fdg_sheet_img" src="assets/img/london-night-sm.jpg?v=7" alt="Tower Bridge at dusk" loading="lazy" decoding="async" /></div>
+            <p class="fdg_outro">Every marathon since has carried those extra 195 metres.</p>
+          </div>
+        </section></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 10 BEYOND: diagonal gallery ============ -->
+  <section class="wm-light wm-beyond" id="beyond">
+    <div class="dia_wrap" data-anm-diagonal-gallery data-anm-step="110" data-anm-duration="0.9" data-anm-thumb="22">
+      <div class="dia_stage" data-anm-dia-stage>
+        <h2 class="dia_headline"><span>Beyond</span> <span class="dia_dim">the Majors</span></h2>
+        <div class="dia_photos" id="dia-photos"></div>
+        <div class="dia_copy" id="dia-copy"></div>
+        <p class="dia_count" aria-hidden="true"><span class="dia_number" data-anm-dia-number></span> <span class="dia_total" data-anm-dia-total></span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 11 THE INDEX: hover index ============ -->
+  <section class="hi_wrap wm-index" id="index" data-anm-hover-index data-anm-range="2" data-anm-dim="14" data-anm-follow="9">
+    <p class="hi_label"><span class="wm-accent">08</span> The Index · seventeen worth the airfare</p>
+    <ol class="hi_list" data-anm-hi-list id="hi-list"></ol>
+    <figure class="hi_card" data-anm-hi-card aria-hidden="true"><div class="hi_frame" data-anm-hi-frame></div></figure>
+  </section>
+
+  <!-- ============ 12 FACES: scale slider ============ -->
+  <section class="wm-faces">
+    <div class="wm-faces_head">
+      <p class="wm-eyebrow"><span>09</span> Faces of the road</p>
+      <h2 class="wm-display">Forty thousand stories<br><span class="wm-dim">on one start line.</span></h2>
+    </div>
+    <div class="scs_wrap" data-anm-scale-slider role="group" aria-label="Runner photos" aria-roledescription="carousel">
+      <div class="scs_scene" data-anm-scale-slider-scene id="scs-scene"></div>
+    </div>
+  </section>
+
+  <!-- ============ 13 FIND YOUR RACE: magnetic tags ============ -->
+  <section class="mtc_wrap wm-tags" data-anm-magnetic-tag-cloud data-anm-gap="0" data-anm-max-rows="4" data-anm-hover-radius="90" data-anm-hover-strength="1" data-anm-spin="1" data-anm-repel-radius="120" data-anm-repel-strength="64" data-anm-stiffness="180" data-anm-damping="0.38" data-anm-throw-strength="1">
+    <div class="wm-tags_head">
+      <p class="wm-eyebrow"><span>10</span> Find your race</p>
+      <p class="wm-hint">Sweep through them</p>
+    </div>
+    <div class="mtc_cloud" data-anm-mtc-cloud><ul class="mtc_list" role="list" id="mtc-list"></ul></div>
+  </section>
+
+  <!-- ============ 14 FAQ: accordion ============ -->
+  <section class="accordion_demo_wrap wm-faq" id="faq">
+    <h2 class="accordion_demo_title">Questions <span class="accordion_demo_title_grey">before the gun</span></h2>
+    <div class="accordion_demo_content">
+      <div data-anm-accordion data-anm-allow-multiple="false" class="accordion_section" id="wm-faq-list"></div>
+    </div>
+  </section>
+
+  <!-- ============ 15 FINALE: image fly-in ============ -->
+  <section class="ifi_section wm-finale" data-anm-image-fly-in data-anm-duration="10" data-anm-depth="2000" data-anm-speed="1" data-anm-scroll-boost="3.5" data-anm-pan="40" data-anm-hole-buffer="120">
+    <div class="ifi_stage" data-anm-ifi-stage id="ifi-stage"></div>
+    <div class="ifi_content" data-anm-ifi-content>
+      <h2 class="ifi_headline" data-anm-ifi-headline><span>The start line</span><br><span class="ifi_headline_grey">is waiting.</span></h2>
+      <p class="ifi_support" data-anm-ifi-support>Pick a city. Give it <b>sixteen weeks</b>. Then give it everything.</p>
+      <a class="wm-btn" href="#top">Back to the start</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wm-footer" id="credits">
+  <div class="wm-footer_top">
+    <p class="wm-footer_brand">42.195</p>
+    <p class="wm-footer_note">A fan-made atlas of the world’s marathons. Not affiliated with any race or organiser. Dates and details change, so check each race’s official site before you book.</p>
+  </div>
+  <details class="wm-credits">
+    <summary>Photo credits · Wikimedia Commons</summary>
+    <ol id="credits-list"></ol>
+  </details>
+</footer>
+
+<!-- Content first (builds component markup), then libraries, then components. -->
+<script src="js/content.js?v=7"></script>
+<script src="js/faq-menu.js?v=7"></script>
+<script src="js/credits.js?v=7"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+<script src="js/site.js?v=7"></script>
+<script src="vendor/gooey-preloader.js?v=7"></script>
+<script src="vendor/floating-navbar.js?v=7"></script>
+<script src="vendor/multi-level-drawer-menu.js?v=7"></script>
+<script src="vendor/text-reveal.js?v=7"></script>
+<script src="vendor/rotating-words.js?v=7"></script>
+<script src="vendor/echo-headline.js?v=7"></script>
+<script src="vendor/dual-scramble.js?v=7"></script>
+<script src="vendor/curtain-slider.js?v=7"></script>
+<script src="vendor/split-flap-board.js?v=7"></script>
+<script src="vendor/stacking-cards.js?v=7"></script>
+<script src="vendor/process-rail.js?v=7"></script>
+<script src="vendor/ascii-overlay.js?v=7"></script>
+<script src="vendor/feature-dialog.js?v=7"></script>
+<script src="vendor/diagonal-gallery.js?v=7"></script>
+<script src="vendor/hover-index.js?v=7"></script>
+<script src="vendor/scale-slider.js?v=7"></script>
+<script src="vendor/magnetic-tag-cloud.js?v=7"></script>
+<script src="vendor/elastic-divider.js?v=7"></script>
+<script src="vendor/accordion.js?v=7"></script>
+<script src="vendor/image-fly-in.js?v=7"></script>
+</body>
+</html>
